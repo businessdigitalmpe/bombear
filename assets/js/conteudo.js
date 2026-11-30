@@ -101,7 +101,7 @@ window.BOMBEAR = {
       { palavra: "Indústria", foto: { src: "assets/img/hero-industria.webp", alt: "Bomba centrífuga instalada em casa de máquinas, com quadro de comando e tubulação" } },
       { palavra: "Lazer",     foto: { src: "assets/img/hero-lazer.webp", alt: "Piscina com cascata e hidromassagem em casa de alto padrão" } }
     ],
-    paragrafo: "Bombas, irrigação, piscina e jardinagem em um só lugar. A gente entende o problema antes de indicar o produto e continua atendendo depois da compra.",
+    paragrafo: "Bombas, irrigação, piscina e jardinagem em um só lugar. A gente entende o problema antes de indicar o produto.",
     ctaPrincipal: "Falar com a Bombear",
     ctaSecundario: "Ver categorias"
   },
