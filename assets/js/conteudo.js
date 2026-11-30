@@ -31,7 +31,7 @@ window.BOMBEAR = {
     fontes: {
       titulo: "Outfit",          // Manual de Marca: Outfit nos títulos
       corpo:  "Figtree",         // Manual de Marca: Figtree no texto
-      googleFonts: "https://fonts.googleapis.com/css2?family=Outfit:wght@600;800;900&family=Figtree:wght@400;500;600;700&display=swap"
+      googleFonts: "https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=Figtree:wght@400;500;600;700&display=swap"
     }
   },
 
