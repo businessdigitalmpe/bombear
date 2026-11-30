@@ -266,7 +266,7 @@ window.BOMBEAR = {
     eyebrow: "Contato",
     tituloAntes: "A bomba do",
     tituloDestaque: "tamanho certo",
-    tituloDepois: "para o seu caso.",
+    tituloDepois: "para a sua necessidade.",
     paragrafo: "",
     botao: "Chamar no WhatsApp"
   },
