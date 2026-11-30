@@ -220,7 +220,7 @@ window.BOMBEAR = {
   /* ---------- HOME: QUEM SOMOS (resumo) ---------- */
   quemSomosResumo: {
     eyebrow: "Por trás da Bombear",
-    titulo: "Gente que entende de água",
+    titulo: "Gente que entende de bomba d'água",
     paragrafo: "A Bombear nasceu da Pé de Serra Irrigação, que há 3 anos dimensiona bombas e sistemas de irrigação no Ceará. No Eusébio, trouxemos o mesmo jeito de trabalhar: entender o problema antes de indicar o produto.",
     itens: [
       { titulo: "Diagnóstico antes da venda", texto: "Antes de indicar a bomba, a gente entende altura, distância, vazão e uso." },
