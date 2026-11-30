@@ -300,6 +300,8 @@ window.BOMBEAR = {
       { src: null, alt: "Equipe atendendo cliente no balcão" },
       { src: null, alt: "Prateleira de tubos e conexões" }
     ],
+    /* Seção dos 4 pilares (Diagnóstico, Projeto, Showroom, Raízes): false = escondida */
+    mostrarPilares: false,
     /* Ilustrações dos 4 pilares, na mesma ordem dos pilares abaixo */
     iconesPilares: [
       { src: "assets/img/icones/diagnostico.webp", alt: "" },

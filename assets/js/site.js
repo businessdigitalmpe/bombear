@@ -402,9 +402,9 @@
         (p.intro ? '<p class="lead" style="margin-top:24px;max-width:58ch">' + esc(p.intro) + "</p>" : "") +
       "</div></section>" +
       historia + fotos +
-      '<section class="secao" style="background:var(--fundo-suave)"><div class="container">' +
-        '<ul class="pilares">' + pilares + "</ul>" +
-        '<div style="margin-top:56px;display:flex;flex-wrap:wrap;gap:12px;align-items:center">' +
+      (p.mostrarPilares !== false ? '<section class="secao" style="background:var(--fundo-suave)"><div class="container"><ul class="pilares">' + pilares + "</ul></div></section>" : "") +
+      '<section class="secao" style="padding-top:0"><div class="container">' +
+        '<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">' +
           '<a class="btn btn--azul" href="' + linkWhats() + '" target="_blank" rel="noopener">' + ICONES.chat + "Falar com a Bombear" + ICONES.seta + "</a>" +
           '<a class="btn btn--contorno" href="index.html#categorias">Ver categorias</a>' +
         "</div>" +
