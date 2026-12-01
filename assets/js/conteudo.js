@@ -255,6 +255,7 @@ window.BOMBEAR = {
       { nome: "Viqua", logo: "assets/img/marcas/viqua.png" },
       { nome: "Paraboni", logo: "assets/img/marcas/paraboni.png" },
       { nome: "Makita", logo: "assets/img/marcas/makita.png" },
+      { nome: "Husqvarna", logo: "assets/img/marcas/husqvarna.png" },
       { nome: "Plastmar", logo: "assets/img/marcas/plastmar.png" },
       { nome: "HTH", logo: "assets/img/marcas/hth.png" },
       { nome: "Sodramar", logo: "assets/img/marcas/sodramar.png" },
