@@ -53,7 +53,7 @@ window.BOMBEAR = {
 
   /* ---------- CONTATO ---------- */
   contato: {
-    endereco: "CE-040, 390",
+    endereco: "4G9V+MP Centro",
     cidade: "Eusébio",
     uf: "CE",
     cep: "61760-000",
@@ -72,8 +72,8 @@ window.BOMBEAR = {
     },
     instagram: "https://instagram.com/bombear.eusebio",
     facebook: "",                     // vazio = ícone do Facebook não aparece
-    mapaEmbed: "https://www.google.com/maps?q=CE-040,+390,+Eus%C3%A9bio+-+CE&output=embed",
-    mapaRota: "https://www.google.com/maps/dir/?api=1&destination=CE-040,+390,+Eus%C3%A9bio+-+CE"
+    mapaEmbed: "https://www.google.com/maps?q=4G9V%2BMP+Centro,+Eus%C3%A9bio+-+CE&output=embed",
+    mapaRota: "https://www.google.com/maps/dir/?api=1&destination=4G9V%2BMP+Centro,+Eus%C3%A9bio+-+CE"
   },
 
   /* ---------- SEO POR PÁGINA ---------- */
