@@ -94,6 +94,8 @@
       logo: D.empresa.logo, telephone: D.contato.telefone, email: D.contato.email,
       address: { "@type": "PostalAddress", streetAddress: D.contato.endereco, addressLocality: D.contato.cidade,
         addressRegion: D.contato.uf, postalCode: D.contato.cep, addressCountry: "BR" },
+      geo: D.contato.latitude ? { "@type": "GeoCoordinates", latitude: D.contato.latitude, longitude: D.contato.longitude } : undefined,
+      hasMap: D.contato.perfilGoogle || undefined,
       openingHoursSpecification: horarios
     };
     var sc = document.createElement("script"); sc.type = "application/ld+json"; sc.textContent = JSON.stringify(ld);
@@ -213,7 +215,8 @@
           "</div>" +
           '<nav aria-label="Rodapé"><p class="rodape__rotulo">Navegue</p><ul class="rodape__nav">' + nav + "</ul></nav>" +
           "<div>" + mapa +
-            '<a class="link-seta" href="' + esc(c.mapaRota) + '" target="_blank" rel="noopener">Ver rota no Google Maps ' + ICONES.seta + "</a>" +
+            '<div style="display:flex;flex-wrap:wrap;gap:0 24px"><a class="link-seta" href="' + esc(c.mapaRota) + '" target="_blank" rel="noopener">Ver rota no Google Maps ' + ICONES.seta + "</a>" +
+            (c.perfilGoogle ? '<a class="link-seta" href="' + esc(c.perfilGoogle) + '" target="_blank" rel="noopener">Avaliações no Google ' + ICONES.seta + "</a>" : "") + "</div>" +
           "</div>" +
         "</div>" +
         '<div class="rodape__base"><span>' + esc(D.rodape.copyright) + "</span><span>" + esc(D.empresa.razaoSocial) + " · CNPJ " + esc(D.empresa.cnpj) + "</span></div>" +

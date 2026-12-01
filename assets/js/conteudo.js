@@ -72,8 +72,12 @@ window.BOMBEAR = {
     },
     instagram: "https://instagram.com/bombear.eusebio",
     facebook: "",                     // vazio = ícone do Facebook não aparece
-    mapaEmbed: "https://www.google.com/maps?q=4G9V%2BMP+Centro,+Eus%C3%A9bio+-+CE&output=embed",
-    mapaRota: "https://www.google.com/maps/dir/?api=1&destination=4G9V%2BMP+Centro,+Eus%C3%A9bio+-+CE"
+    /* Ponto exato da loja no Google Maps (perfil "Bombear") */
+    latitude: -3.8807973,
+    longitude: -38.4556537,
+    perfilGoogle: "https://www.google.com/maps/place/Bombear/@-3.8807973,-38.4556537,17z/data=!4m6!3m5!1s0x7c75bfa639004e7:0x47862d0e56ff969a!8m2!3d-3.8807973!4d-38.4556537",
+    mapaEmbed: "https://www.google.com/maps?q=-3.8807973,-38.4556537&z=17&output=embed",
+    mapaRota: "https://www.google.com/maps/dir/?api=1&destination=-3.8807973,-38.4556537"
   },
 
   /* ---------- SEO POR PÁGINA ---------- */
